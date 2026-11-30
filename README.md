@@ -95,13 +95,16 @@ const config = {
 
 ---
 
-## 👤 作者
+## 作者
 
-**Hunter**  
+**Hunter.Zong**
+
 - GitHub: [@hunter00zb](https://github.com/hunter00zb)
 
 ---
 
-> 如果这个项目对你有帮助，欢迎 ⭐ Star！
->
-> 
+<div align="center">
+
+⭐ 如果这个项目对你有帮助，请 star 支持一下！
+
+</div>
